@@ -280,13 +280,6 @@ combos {
             layers = <0>;               // 0번(기본) 레이어에서만 작동
         };
 
-        combo_exc{
-            timeout-ms = <100>;
-            key-positions = <27 28>;    // '<' 키와 '>' 키의 위치 번호
-            bindings = <&kp EXCLAMATION>;     //  느낌표(exclamation mark) 발동   QMK의 LSFT(KC_1)= &kp LS(A)
-            layers = <0>;               // 0번(기본) 레이어에서만 작동
-        };
-		
         combo_insert{
             timeout-ms = <100>;
             key-positions = <28 29>;    	// '.' 키와 '/' 키의 위치 번호 
@@ -321,6 +314,13 @@ combos {
 
 	};
 /*  영타에서 빈번한 오타 발생에 따라 콤보를 줄이려는 목적으로, 해당 콤보 사용 해제.
+        combo_exc{
+            timeout-ms = <100>;
+            key-positions = <27 28>;    // '<' 키와 '>' 키의 위치 번호
+            bindings = <&kp EXCLAMATION>;     //  느낌표(exclamation mark) 발동   QMK의 LSFT(KC_1)= &kp LS(A)
+            layers = <0>;               // 0번(기본) 레이어에서만 작동
+        };
+		
 
         combo_esc {
             timeout-ms = <50>;
